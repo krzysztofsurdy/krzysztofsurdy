@@ -13,3 +13,7 @@ Fun fact: I'm in the Cyberpunk 2077 credits - back at GOG I built the rewards sy
 Currently poking at the [Symfony AI](https://github.com/symfony/ai) OSS initiative, hoping I can make someone's world a bit better.
 
 Got an interesting project or smth? Ping me at surdykrzysztof@gmail.com or on [LinkedIn](https://www.linkedin.com/in/krzysztof-surdy/).
+
+#### Certificates
+- **AWS Certified Generative AI Developer - Professional** - AWS Training and Certification, Nov 2026
+- **Symfony 8 Developer** - Symfony, Oct 2026
